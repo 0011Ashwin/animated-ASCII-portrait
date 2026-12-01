@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Animated ASCII Portrait</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="portrait" aria-label="An animated portrait drawn with ASCII characters"></canvas>
+  <div id="toast" hidden></div>
+  <audio id="background-music"
+    src="Dilruba%20Dilnasheen%20-%20Rito%20Riba%20%5BEdit%20Audio.mp3"
+    preload="auto" hidden></audio>
+
+  <script src="portrait.js"></script>
+  <!-- Optional local photo + settings (created by tools/embed-photo.js). -->
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="animated-ascii.js"></script>
+</body>
+</html>
